@@ -6,5 +6,5 @@ Tuesday October 7th.
 * Communication via discord - TA added
 * Discussing plans for next week - Message TA with plan
 * Three expectations:
-* * What we did last week, what we’re doing this week, blocker
+ * What we did last week, what we’re doing this week, blocker
 * Project part 2 due October 21.
