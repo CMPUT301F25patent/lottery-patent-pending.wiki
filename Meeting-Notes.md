@@ -1,4 +1,6 @@
 Tuesday October 7th. 
+
+***
 6:30:
 * Attendance is mandatory
 * Communication via discord - TA added
