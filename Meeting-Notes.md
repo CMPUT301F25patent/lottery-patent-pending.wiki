@@ -12,20 +12,20 @@ Tuesday October 7th.
 
 ***
 Sunday October 12th.
->2:30:
+2:30:
 * Start time at 2:30
 * Starting discussion on storyboard 
 * Started User Stories
 
->3:07: 
+3:07: 
 * Finished User Stories story board
 *Started discussing Organizer story board
 
->3:34:
+3:34:
 *Started discussion on Admin Story board
 
->3:44:
+3:44:
 *Finished Admin Story board
 
->3:46:
+3:46:
 *Decided on whose doing what for the upcoming week.
