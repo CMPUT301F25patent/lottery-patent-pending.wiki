@@ -1,3 +1,4 @@
+***
 Tuesday October 7th. 
 
 ***
@@ -11,7 +12,9 @@ Tuesday October 7th.
 
 
 ***
-Sunday October 12th.
+Sunday October 12th
+
+***
 2:30:
 * Start time at 2:30
 * Starting discussion on storyboard 
