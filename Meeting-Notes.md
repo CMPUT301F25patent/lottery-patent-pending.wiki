@@ -11,7 +11,6 @@
 ***
 ## Sunday October 12th
 2:30:
-* Start time at 2:30
 * Starting discussion on storyboard 
 * Started User Stories
 
