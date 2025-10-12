@@ -7,7 +7,8 @@
 > * What we did last week, what we’re doing this week, blocker
 * Project part 2 due October 21.
 
-***
+
+
 ## Sunday October 12th
 2:30:
 * Starting discussion on storyboard 
