@@ -27,5 +27,8 @@
 
 3:46:
 * Decided on whose doing what for the upcoming week.
+* Product backlog: finished adding issues from project description, need to refine
+* UI mockups and storyboards: Moff and Erik
+* OOA: Michael, Ritvik, and Ebuka
 
 ***
