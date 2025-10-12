@@ -1,5 +1,4 @@
-***
-Tuesday October 7th. 
+# Tuesday October 7th 
 
 ***
 6:30:
@@ -11,8 +10,8 @@ Tuesday October 7th.
 * Project part 2 due October 21.
 
 
-***
-Sunday October 12th
+
+# Sunday October 12th
 
 ***
 2:30:
