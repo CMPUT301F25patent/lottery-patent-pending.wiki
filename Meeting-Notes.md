@@ -19,13 +19,15 @@ Sunday October 12th.
 
 3:07: 
 * Finished User Stories story board
-*Started discussing Organizer story board
+* Started discussing Organizer story board
 
 3:34:
-*Started discussion on Admin Story board
+* Started discussion on Admin Story board
 
 3:44:
-*Finished Admin Story board
+* Finished Admin Story board
 
 3:46:
-*Decided on whose doing what for the upcoming week.
+* Decided on whose doing what for the upcoming week.
+
+***
