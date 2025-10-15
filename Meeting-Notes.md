@@ -35,5 +35,8 @@
 6:32 
 * Checked up on the team asked how we're going with things
 
+6:40
+* Finished meeting
+
 
 ***
