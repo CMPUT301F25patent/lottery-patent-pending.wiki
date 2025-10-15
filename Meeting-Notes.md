@@ -30,4 +30,10 @@
 * UI mockups and storyboards: Moff and Erik
 * OOA: Michael, Ritvik, and Ebuka
 
+## Tuesday Oct 14
+
+6:32 
+* Checked up on the team asked how we're going with things
+
+
 ***
