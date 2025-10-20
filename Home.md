@@ -1,8 +1,8 @@
 ### Welcome to the lottery-patent-pending wiki!
 
 ## Team members:
-| Github username | CCID   |
-|-------------|--------|
+| Github username | CCID   | Name |
+|-------------|--------|--------|
 | erikbacsa   | ebacsa |
 | name2       | ccid2  |
 | name3       |   ccid3|
