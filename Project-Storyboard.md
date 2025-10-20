@@ -1,6 +1,11 @@
-# Storyboard
 
 [Figma link to view UI and Storyboard](https://www.figma.com/design/3egjVka0a7PrqU95H0UWvI/Patent-Pending-UI?node-id=0-1&p=f&t=c83GkAev695A8XGW-0)
+
+# UI Mockup
+<img alt="User Interface Mockup" src="https://github.com/user-attachments/assets/955c50fa-b94a-48c7-9918-4ebc3a46812f" />
+
+# Storyboard
+
 
 
 ![Patent Pending UI](https://github.com/user-attachments/assets/c012d5cf-5ca3-4be6-a6e7-42463b4df08d)
