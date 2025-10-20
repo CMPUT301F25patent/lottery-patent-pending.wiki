@@ -3,7 +3,7 @@
 ## Team members:
 | Github username | CCID   | Name |
 |-------------|--------|--------|
-| erikbacsa   | ebacsa |
+| erikbacsa   | ebacsa | Erik |
 | name2       | ccid2  |
 | name3       |   ccid3|
 | name4       |   ccid4|
