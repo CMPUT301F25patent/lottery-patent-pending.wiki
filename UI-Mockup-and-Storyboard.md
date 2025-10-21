@@ -22,11 +22,12 @@
 
 ## Organizer Page
 
-<img alt="image" src="https://github.com/user-attachments/assets/f3efb3c9-0ed4-4fe6-9e49-a8d3f54e11f1" />
-<img alt="image" src="https://github.com/user-attachments/assets/1168838c-e02f-4d56-85d6-aad29b89412a" />
-<img alt="image" src="https://github.com/user-attachments/assets/011426de-fed8-4fbc-8e8b-5a768907ab9c" />
-<img alt="image" src="https://github.com/user-attachments/assets/a66278cf-493f-4132-8992-475e58330818" />
-<img width="1066" height="381" alt="image" src="https://github.com/user-attachments/assets/bb3f27bd-0d5a-4ce2-847e-4326357d2fa0" />
+<img alt="image" src="https://github.com/user-attachments/assets/b2b19b81-dc9c-47f1-8c7e-97c1f9e158bb" />
+<img alt="image" src="https://github.com/user-attachments/assets/00fc8872-3cc3-4e4b-bacf-03da71b98531" />
+<img alt="image" src="https://github.com/user-attachments/assets/c19aced4-98b3-43bf-a419-7aa149e72aaf" />
+<img alt="image" src="https://github.com/user-attachments/assets/8d29ed7f-6757-428c-b844-30f175abeccb" />
+<img alt="image" src="https://github.com/user-attachments/assets/de031489-1142-4692-86b8-4e03d779c761" />
+<img alt="image" src="https://github.com/user-attachments/assets/a113d963-d976-4d1e-b3fc-3dca9f033277" />
 
 
 
@@ -36,7 +37,7 @@
 ***
 
 ## Attendee Page
-<img alt="image" src="https://github.com/user-attachments/assets/370e28ad-4f14-460e-ba94-f9897ced7584" />
+<img alt="image" src="https://github.com/user-attachments/assets/e8a62b5d-100f-4721-8652-e09fab237759" />
 <img alt="image" src="https://github.com/user-attachments/assets/9811dbd8-ba97-4217-9ad2-fda3b543db1d" />
 
 
