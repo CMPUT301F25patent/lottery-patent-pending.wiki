@@ -4,9 +4,9 @@
 | Github username | CCID   | Name |
 |-------------|--------|--------|
 | erikbacsa   | ebacsa | Erik |
-| name2       | ccid2  |
-| name3       |   ccid3|
-| name4       |   ccid4|
-| name5       |   ccid5|
-| name6       |   ccid6|
+| ritvikdas   | ritvik2 | Ritvik |
+| ebxka       | chukwueb | Ebuka |
+| michaelhgao |   mhgao| Michael |
+| m-esh-66    |   meshlema| Marcus |
+| moffat11    |   mmuriith| Moffat |
 
