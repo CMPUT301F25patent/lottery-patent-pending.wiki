@@ -40,3 +40,13 @@
 
 
 ***
+
+## Tuesday Oct 21
+
+5:34
+* Talked about issues that may have happened and how we can improve
+* Talked about what we completed for part 2
+* Talked about what we should be get for this week
+* Pointers on getting started with firebase
+* How to split up tickets
+
