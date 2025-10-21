@@ -50,3 +50,6 @@
 * Pointers on getting started with firebase
 * How to split up tickets
 
+5:46
+* Meeting concluded
+
