@@ -60,3 +60,6 @@
 * Assigned tickets
 * Need clarification for US.2.06.04
 * Building skeletal code for CRC classes
+* Everyone added to firebase database
+4:00
+* Meeting concluded
