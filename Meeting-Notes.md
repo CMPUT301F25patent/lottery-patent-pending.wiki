@@ -47,9 +47,16 @@
 * Talked about issues that may have happened and how we can improve
 * Talked about what we completed for part 2
 * Talked about what this next week should look like in terms of workload
-* Pointers on getting started with firebase
+* Recommended how to get started with firebase
 * How to split up tickets
 
 5:46
 * Meeting concluded
 
+## Oct 26
+
+3:00
+* Started discussion on how to handle tickets and making basic requirements
+* Assigned tickets
+* Need clarification for US.2.06.04
+* Building skeletal code for CRC classes
