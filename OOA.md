@@ -1,4 +1,4 @@
-<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/9ce3bd81-79e5-43e5-b070-1d0e38d88cd4" />
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/3fb17bf6-7df0-41f0-9a75-4f59cb823071" />
 
 ### User
 
@@ -6,7 +6,7 @@ This is the abstract parent class that represents any system user. It defines co
 
 Collaborates with:
 * FirebaseManager because all user data (profiles, roles, and activity) must be stored and retrieved from the database. 
-* Also serves as a superclass for Entrant, Organizer, and Admin.
+* Also serves as a superclass for Entrant, Organizer.
 
 <img width="500" height="465" alt="image" src="https://github.com/user-attachments/assets/464d828c-7044-42b9-bea7-c03e3e841597" />
 
