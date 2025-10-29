@@ -63,3 +63,14 @@
 * Everyone added to firebase database
 4:00
 * Meeting concluded
+
+## Oct 28
+5:45
+* Have to implement geoLocation
+* Update usesStories to include numbers
+* How the user class will be implemented
+* Team discussion on how to approach the week
+* Talked about the UI of the app
+
+6:10 
+* Meeting concluded.
