@@ -6,8 +6,9 @@
 <img alt="User Interface Mockup" src="https://github.com/user-attachments/assets/955c50fa-b94a-48c7-9918-4ebc3a46812f" />
 
 # Storyboard
+<img width="1249" height="1012" alt="Screenshot 2025-10-31 021043" src="https://github.com/user-attachments/assets/9d38e603-defd-42f8-8884-c13a10ffad0f" />
 
-<img width="17463" height="14226" alt="Storyboard" src="https://github.com/user-attachments/assets/eccf6218-c529-40ec-b8d7-9148c5a4df13" />
+
 
 
 # Zoomed in view of storyboard
