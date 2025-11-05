@@ -74,3 +74,21 @@
 
 6:10 
 * Meeting concluded.
+
+## Nov 4
+5:24
+* Discussed compiling app
+*Part 4 Expectations:
+*Address all part 3 feedback, whether we accept it or not
+* ensure code follows some coding conventions
+*provide class description
+* every method must be described
+* any design pattern need a brief description
+* any issues with code, include comment
+* Javadocs for all classes and methods
+* Test cases
+* Intent tests for all US
+* Unit testing for model classes
+*test firebase based off mock data
+*UML class diagrams for all classes implemented
+* Ensure backlogs meet requirements
