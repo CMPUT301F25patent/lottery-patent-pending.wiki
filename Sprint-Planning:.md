@@ -14,7 +14,7 @@
 
 
 ***
-# Week 1 (Oct 23-30):
+# Week 2 (Oct 31-Nov 7):
 * Begin ticket work
 * Implement basic user feature
 * priorities cohesion between tickets, so that all tickets build on top  of one another
