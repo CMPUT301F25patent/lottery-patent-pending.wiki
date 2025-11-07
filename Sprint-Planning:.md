@@ -13,7 +13,9 @@
 1. Admin
 2. FirebaseManager Class
 
-
+### Michael
+1. WaitingList class
+2. LotterySystem class
 
 ***
 # Week 2 (Oct 31-Nov 7):
@@ -33,3 +35,9 @@
 2. Admin Browse Users
 3. Admin Delete Events
 4. Admin Delete Users
+
+### Michael
+1. Entrant join waiting list
+2. Entrant leave waiting list
+3. Entrant see available events
+4. Organizer view list of chosen entrants (TODO)
