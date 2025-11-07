@@ -24,15 +24,15 @@
 ## Organizer Page
 <img width="1005" height="838" alt="image" src="https://github.com/user-attachments/assets/009aee0d-db26-4407-879f-7043df1a98ae" />
 <img width="1000" height="536" alt="image" src="https://github.com/user-attachments/assets/6b1f39d2-7e29-4392-a2bc-8b21f3319d17" />
-
-
+<img width="1235" height="492" alt="image" src="https://github.com/user-attachments/assets/0d1ecafb-6e80-41b8-8e17-8c18f15ed332" />
+<img width="1026" height="453" alt="image" src="https://github.com/user-attachments/assets/afa3bc18-1cb9-4d15-91f7-569f7afb168f" />
+<img width="1096" height="457" alt="image" src="https://github.com/user-attachments/assets/92f6ef32-001e-4b9a-bcc8-adec61f66117" />
 
 
 ***
 
 ## Attendee Page
-<img width="1184" height="649" alt="Screenshot 2025-10-31 015325" src="https://github.com/user-attachments/assets/3b67477b-399c-484c-87c2-ff33f19af046" />
-<img width="342" height="565" alt="Screenshot 2025-10-31 015358" src="https://github.com/user-attachments/assets/d4fd276f-4394-4035-924c-cb1c5ecd6cbe" />
+<img width="1377" height="746" alt="image" src="https://github.com/user-attachments/assets/0b0b88c5-a0e1-45cf-bf05-c33dab9edfd0" />
 
 
 
