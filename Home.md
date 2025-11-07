@@ -10,3 +10,7 @@
 | m-esh-66    |   meshlema| Marcus |
 | moffat11    |   mmuriith| Moffat |
 
+
+## Notice of Feedback:
+- Based on feedback from project part 2, we added user story numbers to our storyboard.
+
