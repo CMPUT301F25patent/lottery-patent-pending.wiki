@@ -33,6 +33,8 @@
 
 ## Attendee Page
 <img width="1377" height="746" alt="image" src="https://github.com/user-attachments/assets/0b0b88c5-a0e1-45cf-bf05-c33dab9edfd0" />
+<img width="729" height="512" alt="image" src="https://github.com/user-attachments/assets/6aeb5fda-735f-403a-8522-b4c705d6d6da" />
+
 
 
 
