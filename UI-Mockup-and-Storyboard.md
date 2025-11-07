@@ -42,9 +42,10 @@
 ***
 
 ## Admin Page
-<img width="891" height="299" alt="Screenshot 2025-10-31 015435" src="https://github.com/user-attachments/assets/88ce21d9-341d-470f-9aec-29bc4797d483" />
-<img width="1662" height="369" alt="Screenshot 2025-10-31 015512" src="https://github.com/user-attachments/assets/5ae5706a-2d5f-4e3c-b90b-fa8d7639e4a9" />
-<img width="1633" height="309" alt="Screenshot 2025-10-31 015544" src="https://github.com/user-attachments/assets/9b7b1aae-f498-4e03-afcd-83a7f7536c79" />
+<img width="1048" height="333" alt="image" src="https://github.com/user-attachments/assets/078211d5-7097-4f63-ba01-dfd14f09001c" />
+<img width="1663" height="421" alt="image" src="https://github.com/user-attachments/assets/b506184d-fc9d-44c6-b12a-1568d3770859" />
+<img width="1105" height="333" alt="image" src="https://github.com/user-attachments/assets/8fc54e8d-0d92-43d9-8804-ecf506cffafe" />
+
 
 
 
