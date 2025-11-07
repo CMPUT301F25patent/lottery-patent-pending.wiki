@@ -24,6 +24,9 @@
 ### Moffat
 1. Notification Class
 
+### Erik
+1. QRCodeManager
+
 ***
 # Week 2 (Oct 31-Nov 7):
 * Begin ticket work
@@ -58,3 +61,10 @@
 ### Moffat
 1. Notification sent by Organizer
 2. Notifications sent to winners and losers of the lottery
+
+### Erik
+1. QRcode view events
+2. Login page 
+3. Identify user by device
+4. Edit user profile
+5. Built UI for welcome & attendee page
