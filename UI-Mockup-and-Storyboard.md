@@ -3,10 +3,10 @@
 
 # UI Mockup
 
-<img alt="User Interface Mockup" src="https://github.com/user-attachments/assets/955c50fa-b94a-48c7-9918-4ebc3a46812f" />
+<img alt="User Interface Mockup" src="https://github.com/user-attachments/assets/27b3eaef-427b-4a64-9f3e-0eb0952860fc" />
 
 # Storyboard
-<img width="1249" height="1012" alt="Screenshot 2025-10-31 021043" src="https://github.com/user-attachments/assets/9d38e603-defd-42f8-8884-c13a10ffad0f" />
+<img alt="Storyboard Half-Way Checkpoint" src="https://github.com/user-attachments/assets/84d30cf0-507c-4331-bd24-016ba66b8d8a" />
 
 
 
@@ -16,16 +16,15 @@
 ***
 
 ## Welcome page
-
-![Welcome](https://github.com/user-attachments/assets/429dd503-2ea8-4bbf-9062-a9c78f4db5b3)
+<img alt="image" src="https://github.com/user-attachments/assets/4133a966-9771-4a7a-bc2a-bb673543695a" />
 
 
 ***
 
 ## Organizer Page
-<img width="988" height="809" alt="Screenshot 2025-10-31 015004" src="https://github.com/user-attachments/assets/947516fc-cabc-4249-9940-b1ff9a0b52d3" />
-<img width="999" height="795" alt="Screenshot 2025-10-31 015110" src="https://github.com/user-attachments/assets/544ee0d1-c829-42fe-bfd1-d3404eda4446" />
-<img width="267" height="799" alt="Screenshot 2025-10-31 015139" src="https://github.com/user-attachments/assets/837986a6-b3cc-4d85-b44e-4e59d96e1813" />
+<img width="1005" height="838" alt="image" src="https://github.com/user-attachments/assets/009aee0d-db26-4407-879f-7043df1a98ae" />
+<img width="1000" height="536" alt="image" src="https://github.com/user-attachments/assets/6b1f39d2-7e29-4392-a2bc-8b21f3319d17" />
+
 
 
 
