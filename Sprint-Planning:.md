@@ -1,0 +1,27 @@
+# Week 1 (Oct 23-30):
+* Create all class based on CRC cards
+* Add basic methods (getters, setters, etc.)
+* Add obvious attributes
+* Understand underlying approach before beginning ticket work 
+
+## Assigees
+### Marcus
+1. User class
+2. Entrant class (deprecated)
+
+
+
+
+
+***
+# Week 1 (Oct 23-30):
+* Begin ticket work
+* Implement basic user feature
+* priorities cohesion between tickets, so that all tickets build on top  of one another
+
+## Assigees
+### Marcus
+1. Delete user profile
+2. Notification opt out
+3. Lottery Info
+4. Admin view/delete organizers
