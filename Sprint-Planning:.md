@@ -21,6 +21,9 @@
 1. Event Class
 2. Organizer Class
 
+### Moffat
+1. Notification Class
+
 ***
 # Week 2 (Oct 31-Nov 7):
 * Begin ticket work
@@ -51,3 +54,7 @@
 2. Organizer View Event
 3. Organizer Enable GeoLocation Requirement (event boolean only)
 4. Organizer Set Registration Active Period for Event
+
+### Moffat
+1. Notification sent by Organizer
+2. Notifications sent to winners and losers of the lottery
