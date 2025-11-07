@@ -17,6 +17,10 @@
 1. WaitingList class
 2. LotterySystem class
 
+### Ebuka
+1. Event Class
+2. Organizer Class
+
 ***
 # Week 2 (Oct 31-Nov 7):
 * Begin ticket work
@@ -41,3 +45,9 @@
 2. Entrant leave waiting list
 3. Entrant see available events
 4. Organizer view list of chosen entrants (TODO)
+
+### Ebuka
+1. Organizer Create Event
+2. Organizer View Event
+3. Organizer Enable GeoLocation Requirement (event boolean only)
+4. Organizer Set Registration Active Period for Event
