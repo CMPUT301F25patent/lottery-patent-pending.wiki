@@ -4,12 +4,14 @@
 * Add obvious attributes
 * Understand underlying approach before beginning ticket work 
 
-## Assigees
+## Assignees
 ### Marcus
 1. User class
 2. Entrant class (deprecated)
 
-
+### Ritvik
+1. Admin
+2. FirebaseManager Class
 
 
 
@@ -19,9 +21,15 @@
 * Implement basic user feature
 * priorities cohesion between tickets, so that all tickets build on top  of one another
 
-## Assigees
+## Assignees
 ### Marcus
 1. Delete user profile
 2. Notification opt out
 3. Lottery Info
 4. Admin view/delete organizers
+
+### Ritvik
+1. Admin Browse Events
+2. Admin Browse Users
+3. Admin Delete Events
+4. Admin Delete Users
