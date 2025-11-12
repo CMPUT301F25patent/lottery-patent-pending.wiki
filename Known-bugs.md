@@ -1,2 +1,2 @@
 User
-* When user deletes account, the events they organized are still visible.
+* When user deletes account, the events they organized are not deleted.
