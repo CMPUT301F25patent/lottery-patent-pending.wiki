@@ -94,6 +94,7 @@
 * Ensure backlogs meet requirements
 
 ## Nov 18
+5:20:
 * Demonstrated demo of the progress of our app
 * Discussed next steps in completing the app
 * Set timeline for completing 1/2 tickets a week.
