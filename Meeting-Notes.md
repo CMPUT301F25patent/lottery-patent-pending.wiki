@@ -92,3 +92,9 @@
 *test firebase based off mock data
 *UML class diagrams for all classes implemented
 * Ensure backlogs meet requirements
+
+## Nov 18
+* Demonstrated demo of the progress of our app
+* Discussed next steps in completing the app
+* Set timeline for completing 1/2 tickets a week.
+* Discussed implementing our features to main and how it should work.
