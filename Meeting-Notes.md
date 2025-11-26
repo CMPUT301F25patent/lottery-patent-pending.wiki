@@ -99,3 +99,16 @@
 * Discussed next steps in completing the app
 * Set timeline for completing 1/2 tickets a week.
 * Discussed implementing our features to main and how it should work.
+
+## Nov 25
+5:15
+* clarifying 'cancel' state: Canceled entrant refers to anyone who was selected but is not attending a given event.
+* Filters for events: implementation sort of up to us to decide specifics
+* Notifications, new events etc. should come in real-time
+* Look into snapshot listener to get real time FireBase updates
+* Discussion ticket distribution
+* Discussing user singleton class possibility
+* Waiting to see if real-time updates are specific to event updates or not
+* Hide admin button for non-admins
+* Add more info for browsing users as admins
+* Demo will be worth more
