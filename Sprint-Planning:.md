@@ -68,3 +68,47 @@
 3. Identify user by device
 4. Edit user profile
 5. Built UI for welcome & attendee page
+
+
+***
+# Week 3 (Nov 7-14):
+* Address TA feedback
+* Complete all in-progress or incomplete PP3 tickets
+* (Less productive because of reading week) 
+
+## Assignees
+### Marcus
+1. Continued testing 'browse/remove organizers'
+2. Added app icon
+
+
+***
+# Week 4 (Nov 14-21):
+* Work on remaining tickets
+* Validate completeness of tickets in 'Done'
+* Demo'd progress on final product
+* 
+
+## Assignees
+### Marcus
+1. Finished organizer work
+2. Allow image browsing
+3. Admin delete images
+4. Resolved issue with poster NPR
+
+***
+# Week 5 (Nov 22-3):
+* Complete all tickets
+* Validate completeness of tickets in 'Done'
+* Prepare for demo
+* Review deliverables for PP4
+* Unit tests + docs
+
+## Assignees
+### Marcus
+1. Completed assigned tickets
+2. Completed docs
+3. Fixed location NPR and other bug fixes
+4. UI mockups + storyboard
+5. Hid admin to non-admins
+
