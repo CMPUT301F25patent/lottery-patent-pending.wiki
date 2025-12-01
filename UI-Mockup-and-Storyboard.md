@@ -2,10 +2,7 @@ https://www.figma.com/design/3egjVka0a7PrqU95H0UWvI/Patent-Pending-UI?node-id=19
 
 
 # UI Mockup
-![User Interface Mockup](https://github.com/user-attachments/assets/4cf1100d-472e-4d78-b735-74422b9f873a)
+![User Interface Mockup](https://github.com/user-attachments/assets/eef8aa5e-ac95-43d5-a71d-12128e29a27f)
 
 # Storyboard
-![Storyboard Final Checkpoint](https://github.com/user-attachments/assets/5788df6e-f032-4f50-83c6-ac31ba0c59f5)
-
-
-
+![Storyboard Final Checkpoint](https://github.com/user-attachments/assets/d6455572-7f20-4122-b197-4a69e8c753ec)
