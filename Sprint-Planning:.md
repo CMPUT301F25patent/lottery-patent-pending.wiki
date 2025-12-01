@@ -82,7 +82,7 @@
 2. Added app icon
 
 ### Erik
-1. Created search feature, added icons, added filter, updated all UI(organizer, attendee, and admin(events page)
+1. Created search feature for events in attendee/organizer/admin, added icons, added filter, updated all UI for all(organizer, attendee, and admin)
 2. Unified all UI to use header/footer and fragments.
 3. Created event Adapter and spent lots of time on UI and general bug fixes
 
