@@ -81,6 +81,11 @@
 1. Continued testing 'browse/remove organizers'
 2. Added app icon
 
+### Erik
+1. Created search feature, added icons, added filter, updated all UI(organizer, attendee, and admin(events page)
+2. Unified all UI to use header/footer and fragments.
+3. Created event Adapter and spent lots of time on UI and general bug fixes
+
 
 ***
 # Week 4 (Nov 14-21):
@@ -95,6 +100,11 @@
 2. Allow image browsing
 3. Admin delete images
 4. Resolved issue with poster NPR
+
+### Erik
+1. Updated search function
+2. General bug fixes
+
 
 ***
 # Week 5 (Nov 22-3):
@@ -111,4 +121,15 @@
 3. Fixed location NPR and other bug fixes
 4. UI mockups + storyboard
 5. Hid admin to non-admins
+
+### Erik
+1. Added tags to firebase. Organizer can create tags or select existing ones for event
+2. Added filter by tags for attendee, and attendee can filter events by if they joined the waitlist or if they were accepted to the event
+3. Updated Admin UI(for browsing events) converted activities to fragments for some, added toolbar and header for admin panel.
+4. Fixed UI for edit/delete icons for event being visible for attendee and admins instead of organizer
+5. Updated the event detail UI. Made it so attendee can join/leave events waitlist.
+6. Refractored code for live data for events
+7. Added filter for organizer to be able to filter by user being in the waitlist/accepted/joined waitlist
+8. Refactored lottery to be able to draw/redraw attendees
+9. Finished half the features for attendee state functionality such as joining/leaving/rejoining/leaving/canceling events.
 
