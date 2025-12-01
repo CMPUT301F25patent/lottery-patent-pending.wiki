@@ -86,10 +86,11 @@
 2. Unified all UI to use header/footer and fragments.
 3. Created event Adapter and spent lots of time on UI and general bug fixes
 
+### Michael
+1. Created entrant's view of viewing history of events
+2. Created entrants being able to accept event invitations
+3. Started entrants being able to decline event invitations
 
-### Ritvik
-1. Testing of Admin features before moving forward
-2. Started Implementation of Image Uploading
 
 ***
 # Week 4 (Nov 14-21):
@@ -109,10 +110,10 @@
 1. Updated search function
 2. General bug fixes
 
-
-### Ritvik
-1. Implemented Organizer Image uploading
-2. Bug Fixes
+### Michael
+1. Finished entrants being able to decline event invitations
+2. Worked on integrating systems and separate parts
+3. Started integrating organizers selecting entrants into the system
 
 
 ***
@@ -148,8 +149,8 @@
 3. Pop up notifications are received
 4. ACCEPTING and DECLINING the event sign up when they accept their offers
 
-
-### Ritvik
-1. Worked on Intent/UI tests
-2. Worked on list filtering
-
+### Michael
+1. Finished allowing the organizer to sample entrants
+2. Organizer cancelling entrants
+3. Unit tests and intent tests
+4. Refactoring broken/buggy code with system flow
