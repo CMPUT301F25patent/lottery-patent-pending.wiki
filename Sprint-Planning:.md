@@ -91,6 +91,9 @@
 2. Created entrants being able to accept event invitations
 3. Started entrants being able to decline event invitations
 
+### Ebuka
+1. Organize View Events
+
 
 ***
 # Week 4 (Nov 14-21):
@@ -114,6 +117,12 @@
 1. Finished entrants being able to decline event invitations
 2. Worked on integrating systems and separate parts
 3. Started integrating organizers selecting entrants into the system
+
+### Ebuka
+1. Organizer Edit Events
+2. Organizer generate QR code
+3. Organizer view waiting list
+4. Organizer View Entrant Map
 
 
 ***
@@ -154,3 +163,9 @@
 2. Organizer cancelling entrants
 3. Unit tests and intent tests
 4. Refactoring broken/buggy code with system flow
+
+### Ebuka
+1. Allowed Organizer to delete events
+2. Troubleshot organizer map errors
+3. UML Diagram
+4. Attendee Events Troubleshooting
