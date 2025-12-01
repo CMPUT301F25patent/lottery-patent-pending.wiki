@@ -131,5 +131,5 @@
 6. Refractored code for live data for events
 7. Added filter for organizer to be able to filter by user being in the waitlist/accepted/joined waitlist
 8. Refactored lottery to be able to draw/redraw attendees
-9. Finished half the features for attendee state functionality such as joining/leaving/rejoining/leaving/canceling events.
+9. Finished half/remaining code for state of attendee in event such as joining/leaving/rejoining/leaving/canceling events.
 
