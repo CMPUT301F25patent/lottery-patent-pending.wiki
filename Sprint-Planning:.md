@@ -133,3 +133,5 @@
 8. Refactored lottery to be able to draw/redraw attendees
 9. Finished half/remaining code for state of attendee in event such as joining/leaving/rejoining/leaving/canceling events.
 
+### Moffat
+
