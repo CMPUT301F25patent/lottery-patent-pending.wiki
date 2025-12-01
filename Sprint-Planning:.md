@@ -107,7 +107,7 @@
 
 
 ***
-# Week 5 (Nov 22-3):
+# Week 5 (Nov 22-30):
 * Complete all tickets
 * Validate completeness of tickets in 'Done'
 * Prepare for demo
@@ -134,4 +134,8 @@
 9. Finished half/remaining code for state of attendee in event such as joining/leaving/rejoining/leaving/canceling events.
 
 ### Moffat
+1. WIN/LOSE lottery notification after the Lottery system runs
+2. Organizer is fully able to send notifications to the 4 states
+3. Pop up notifications are received
+4. ACCEPTING and DECLINING the event sign up when they accept their offers
 
